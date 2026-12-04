@@ -10,7 +10,7 @@ Client client = Client.From(
 Account account = new Account(client);
 
 Session result = await account.CreateSession(
-    userId: "<USER_ID>",
+    tokenId: "<TOKEN_ID>",
     secret: "<SECRET>"
 );
 ```

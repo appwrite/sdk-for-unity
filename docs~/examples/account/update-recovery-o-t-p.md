@@ -10,7 +10,7 @@ Client client = Client.From(
 Account account = new Account(client);
 
 Token result = await account.UpdateRecoveryOTP(
-    userId: "<USER_ID>",
+    tokenId: "<TOKEN_ID>",
     secret: "<SECRET>",
     password: "password"
 );

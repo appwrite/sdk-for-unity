@@ -1,5 +1,10 @@
 # Change Log
 
+## 0.15.0
+
+* Breaking: Replaced `userId` with `tokenId` on `createSession` and `updateRecoveryOTP`; pass the token's `$id`
+* Updated: Token creation docs no longer say the response reveals an existing account's ID
+
 ## 0.14.1
 
 * Fixed: examples import `System.Collections.Generic` for `List`
